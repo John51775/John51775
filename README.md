@@ -46,8 +46,8 @@ Here are a few highlights from my creative journey:
 ### 🤝 Let’s Connect!
 <p align="center">
   <a href="mailto:ngaruiyajohn86@gmail.com"><img src="https://img.shields.io/badge/Email-%23E4405F.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/johnngugi"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com/yourhandle"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/john-ngugi-61b4a3372"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/@ngaruiya2541"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a>
   <a href="https://johnngugi.github.io"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?&style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 </p>
 
